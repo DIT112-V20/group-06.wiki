@@ -1,0 +1,1 @@
+Information about the DJ SmartCar app connectivity with the car. 
