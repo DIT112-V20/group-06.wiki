@@ -1,3 +1,5 @@
+The car moves to the music.
+
 ## Functional requirements:
 1. The car will move to the music.
 
