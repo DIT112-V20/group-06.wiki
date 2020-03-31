@@ -1,3 +1,5 @@
+The car will do dance moves. 
+
 ## Functional requirements:
 1. The car will perform the selected dance move.
 2. The car will perform all dance moves in a random pattern.
