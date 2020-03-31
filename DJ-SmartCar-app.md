@@ -1,9 +1,9 @@
 ## Functional requirements:
-1.The app will have a function to make the car ‘dance’.
-2.The app will have a function to play music.
-3.The app will have a function to control the car’s movement manually.
+1. The app will have a function to make the car ‘dance’.
+2. The app will have a function to play music.
+3. The app will have a function to control the car’s movement manually.
 
 ## Non-functional requirements:
-4.85% of users will be able to use the app without difficulty.
-5.The app will be compatible with Android devices. 
-6.The app will respond to user input within 1 second.
+4. 85% of users will be able to use the app without difficulty.
+5. The app will be compatible with Android devices. 
+6. The app will respond to user input within 1 second.
