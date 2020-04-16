@@ -7,4 +7,4 @@ The feature makes the car avoid running into things such as walls, table legs, h
 1. The car stops 5 cm away from objects.
 
 ## Related user stories:
-*[Obstacle avoidance](https://github.com/DIT112-V20/group-06/issues/9)
+* [Obstacle avoidance](https://github.com/DIT112-V20/group-06/issues/9)
