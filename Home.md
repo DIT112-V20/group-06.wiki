@@ -11,4 +11,4 @@
 * [Obstacle avoidance feature](https://github.com/DIT112-V20/group-06/wiki/Obstacle-avoidance-feature)
 
 ## Documentation
-* [Test tasks](https://github.com/DIT112-V20/group-06/wiki/Test-Tasks)
+* [UI testing](https://github.com/DIT112-V20/group-06/wiki/Test-Tasks)
