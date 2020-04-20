@@ -9,4 +9,4 @@
 3. The app will respond to user input within 1 second.
 
 ## Related user stories:
-* [UI Prototype](https://github.com/DIT112-V20/group-06/issues/11)
+* [UI Prototype version 1](https://github.com/DIT112-V20/group-06/issues/11)
