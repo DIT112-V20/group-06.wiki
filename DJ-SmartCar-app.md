@@ -1,7 +1,7 @@
 ## Functional requirements:
 1. The app will have a function to make the car ‘dance’.
 2. The app will have a function to play music.
-3. The app will have a function to control the car’s movement manually.
+3. The app will allow the user to select a desired dance move.
 
 ## Non-functional requirements:
 1. 85% of users will be able to use the app without difficulty.
