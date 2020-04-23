@@ -6,8 +6,4 @@
 4. You accidentally chose the wrong dance move. You want to go back and choose another one.
 
 ## Results for version 1
-| Name          | Time          | Observations | Task failure  |
-| ------------- |:-------------:|:------------:|--------------:|
-| name          | time          | observations | task failure  |
-| name          | time          | observations | task failure  |
-| name          | time          | observations | task failure  |
+* 
