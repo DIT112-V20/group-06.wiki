@@ -6,4 +6,12 @@
 4. You accidentally chose the wrong dance move. You want to go back and choose another one.
 
 ## Results for version 1
-* 
+* Majority of the test users found the wording of certain buttons to be unclear
+  * ‘Shuffle’ could mean shuffling music rather than a dance move
+  * ‘Let’s dance’ and ‘Dance to the music’ are not clear descriptions of what the buttons are supposed to do
+* Users found the ‘Dance party’ button to be a bit unclear, it does not really indicate that the car will perform the dances in a randomized order
+* Some users found the back and home buttons to be too small
+
+
+
+
