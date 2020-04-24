@@ -8,3 +8,4 @@
 
 ## Related user stories:
 * [Wifi connectivity for car](https://github.com/DIT112-V20/group-06/issues/30)
+* [Connectivity between car and app](https://github.com/DIT112-V20/group-06/issues/31)
