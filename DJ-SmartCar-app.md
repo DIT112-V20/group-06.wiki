@@ -11,4 +11,5 @@
 ## Related user stories:
 * [UI Prototype version 1](https://github.com/DIT112-V20/group-06/issues/11)
   * [Testing UI prototype](https://github.com/DIT112-V20/group-06/issues/22)
+* [UI Prototype version 2](https://github.com/DIT112-V20/group-06/issues/29)
 
