@@ -12,6 +12,9 @@
 * Users found the ‘Dance party’ button to be a bit unclear, it does not really indicate that the car will perform the dances in a randomized order
 * Some users found the back and home buttons to be too small
 
+## Results for version 2
+
+
 
 
 
