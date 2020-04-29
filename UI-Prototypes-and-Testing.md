@@ -1,3 +1,8 @@
+## UI Protoype Version 1
+Below is the link to version 1 of the dynamic UI prototype
+
+[Version 1 dynamic prototype](https://www.figma.com/proto/Lx9D2WlgJAJgMgJIuNUlqa/UI-prototype?node-id=10%3A25&scaling=scale-down)
+
 ## Test Tasks for version 1
 1. You are feeling down and want to make your car start dancing. You want the car to spin around. 
 2. You want the car to start dancing and you want it to dance the different dance moves. 
@@ -11,6 +16,10 @@
   * ‘Let’s dance’ and ‘Dance to the music’ are not clear descriptions of what the buttons are supposed to do
 * Users found the ‘Dance party’ button to be a bit unclear, it does not really indicate that the car will perform the dances in a randomized order
 * Some users found the back and home buttons to be too small
+
+## UI Prototype Version 2
+Below is the link to version 2 of the dynamic UI prototype  
+[Version 2 dynamic prototype](https://www.figma.com/proto/Lx9D2WlgJAJgMgJIuNUlqa/UI-prototype?node-id=153%3A62&scaling=min-zoom)
 
 ## Test Tasks for version 2
 1. 
