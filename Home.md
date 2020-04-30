@@ -12,4 +12,4 @@
 
 ## Documentation
 * [UI Prototypes and Testing](https://github.com/DIT112-V20/group-06/wiki/UI-Prototypes-and-Testing)
-* [Class diagram](https://github.com/DIT112-V20/group-06/wiki/Class-Diagram)
+* [Class Diagram](https://github.com/DIT112-V20/group-06/wiki/Class-Diagram)
