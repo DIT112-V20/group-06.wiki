@@ -11,5 +11,5 @@
 * [Obstacle avoidance feature](https://github.com/DIT112-V20/group-06/wiki/Obstacle-avoidance-feature)
 
 ## Documentation
-* [UI Prototypes and Testing](https://github.com/DIT112-V20/group-06/wiki/UI-Prototypes-and-Testing)
 * [Class Diagram](https://github.com/DIT112-V20/group-06/wiki/Class-Diagram)
+* [UI Prototypes and Testing](https://github.com/DIT112-V20/group-06/wiki/UI-Prototypes-and-Testing)
