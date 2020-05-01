@@ -22,7 +22,12 @@ Below is the link to version 2 of the dynamic UI prototype
 [Version 2 dynamic prototype](https://www.figma.com/proto/Lx9D2WlgJAJgMgJIuNUlqa/UI-prototype?node-id=153%3A62&scaling=min-zoom)
 
 ## Test Tasks for version 2
-1. 
+1. You are feeling down and want to make your car dance without music. You want the car to do a two-step.
+2. [start from the home page] You want the car to do random dance moves without music.
+   1. You make the car start dancing.
+   2. You want the car to stop dancing.
+3. [allow tester to choose any dance move but not start it] You accidentally chose the wrong dance move. You want to go back and choose another one.
+
 
 ## Results for version 2
 * 
