@@ -13,4 +13,5 @@
   * [Testing UI prototype version 1](https://github.com/DIT112-V20/group-06/issues/22)
 * [UI Prototype version 2](https://github.com/DIT112-V20/group-06/issues/29)
 * [Implement individual dance moves in the app](https://github.com/DIT112-V20/group-06/issues/43)
+* [Implement UI design in the app](https://github.com/DIT112-V20/group-06/issues/44)
 
