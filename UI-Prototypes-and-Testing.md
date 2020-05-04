@@ -1,5 +1,5 @@
 ## UI Protoype Version 1
-Below is the link to version 1 of the dynamic UI prototype
+Below is the link to version 1 of the dynamic UI prototype:
 
 [Version 1 dynamic prototype](https://www.figma.com/proto/Lx9D2WlgJAJgMgJIuNUlqa/UI-prototype?node-id=10%3A25&scaling=scale-down)
 
@@ -18,7 +18,8 @@ Below is the link to version 1 of the dynamic UI prototype
 * Some users found the back and home buttons to be too small
 
 ## UI Prototype Version 2
-Below is the link to version 2 of the dynamic UI prototype  
+Below is the link to version 2 of the dynamic UI prototype:
+
 [Version 2 dynamic prototype](https://www.figma.com/proto/Lx9D2WlgJAJgMgJIuNUlqa/UI-prototype?node-id=153%3A62&scaling=min-zoom)
 
 ## Test Tasks for version 2
