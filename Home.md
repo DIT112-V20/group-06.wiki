@@ -1,7 +1,7 @@
 # Welcome to the DJ SmartCar Wiki!
 
 ## Introduction
-* The purpose of DJ SmartCar is to bring joy! Not only will it help enhance group parties, but it also provides individuals with entertainment during this time of mass isolation.
+The purpose of DJ SmartCar is to bring joy! Not only will it help enhance group parties, but it also provides individuals with entertainment during this time of mass isolation.
 
 ## Milestones/Features
 * [Car dancing feature](https://github.com/DIT112-V20/group-06/wiki/Car-dancing-feature)
