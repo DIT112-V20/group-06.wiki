@@ -31,7 +31,12 @@ Below is the link to version 2 of the dynamic UI prototype:
 
 
 ## Results for version 2
-* 
+* Majority of test users found the second version of the prototype to be more intuitive, easier and faster to navigate compared to the previous version. 
+* Some users found the use of two screens to be unnecessary. They would prefer it if all the buttons were on one screen instead. 
+  * This is something the designers will have to discuss as it would lead to all buttons being marginally smaller. 
+* Users found the back and home buttons to be unclear as it seemed like they would do the same thing. 
+  * The back button will be removed, leaving only the home button. 
+
 
 
 
