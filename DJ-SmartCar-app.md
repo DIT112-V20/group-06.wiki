@@ -17,4 +17,5 @@
 * [Implement UI design in the app](https://github.com/DIT112-V20/group-06/issues/44)
 * [Implement randomized dances in the app](https://github.com/DIT112-V20/group-06/issues/41)
 * [Implement stop button functionality](https://github.com/DIT112-V20/group-06/issues/60)
+* [Single active dance move functionality](https://github.com/DIT112-V20/group-06/issues/61)
 
