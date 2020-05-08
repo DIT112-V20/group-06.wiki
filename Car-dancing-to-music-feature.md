@@ -5,3 +5,6 @@ The car moves to the music.
 
 ## Non-functional requirements:
 1. The car will move within 2 seconds of the track starting.
+
+## Related user stories:
+* [Connect app to Spotify](https://github.com/DIT112-V20/group-06/issues/59)
