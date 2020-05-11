@@ -8,3 +8,4 @@ The car moves to the music.
 
 ## Related user stories:
 * [Connect app to Spotify](https://github.com/DIT112-V20/group-06/issues/59)
+* [Implement start and stop functionality to Spotify and dances](https://github.com/DIT112-V20/group-06/issues/66)
