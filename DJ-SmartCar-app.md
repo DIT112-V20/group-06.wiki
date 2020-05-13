@@ -19,3 +19,4 @@
 * [Implement start and stop button functionality](https://github.com/DIT112-V20/group-06/issues/60)
 * [Single active dance move functionality](https://github.com/DIT112-V20/group-06/issues/61)
 * [Implement start/stop dancing](https://github.com/DIT112-V20/group-06/issues/71)
+* [App logo/icon](https://github.com/DIT112-V20/group-06/issues/80)
