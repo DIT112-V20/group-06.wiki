@@ -12,3 +12,4 @@ The car moves to the music.
 * [App can play music through Spotify](https://github.com/DIT112-V20/group-06/issues/78)
 * [Audio Track Analysis](https://github.com/DIT112-V20/group-06/issues/81)
 * [Make playback UI screen coherent with the rest of the app](https://github.com/DIT112-V20/group-06/issues/82)
+* [Speed and delay parameters can be passed to the car](https://github.com/DIT112-V20/group-06/issues/88)
