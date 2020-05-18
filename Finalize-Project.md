@@ -1,0 +1,11 @@
+Finalize the project in terms of all the documentation, features specification, and demos.
+
+## Functional requirements:
+1. 
+
+## Non-functional requirements:
+1. 
+
+## Related user stories:
+* [Create user manual](https://github.com/DIT112-V20/group-06/issues/90)
+* [Instructions on installing DJ SmartCar system](https://github.com/DIT112-V20/group-06/issues/91)
