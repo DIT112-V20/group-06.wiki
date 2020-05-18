@@ -9,6 +9,7 @@ The purpose of DJ SmartCar is to bring joy! Not only will it help enhance group 
 * [DJ SmartCar app](https://github.com/DIT112-V20/group-06/wiki/DJ-SmartCar-app)
 * [DJ SmartCar app connectivity](https://github.com/DIT112-V20/group-06/wiki/DJ-SmartCar-app-connectivity)
 * [Obstacle avoidance feature](https://github.com/DIT112-V20/group-06/wiki/Obstacle-avoidance-feature)
+* [Finalize Project](https://github.com/DIT112-V20/group-06/wiki/Finalize-Project)
 
 ## Documentation
 * [Class Diagram](https://github.com/DIT112-V20/group-06/wiki/Class-Diagram)
