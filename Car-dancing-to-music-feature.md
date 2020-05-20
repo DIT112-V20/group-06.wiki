@@ -13,3 +13,4 @@ The car moves to the music.
 * [Audio Track Analysis](https://github.com/DIT112-V20/group-06/issues/81)
 * [Make playback UI screen coherent with the rest of the app](https://github.com/DIT112-V20/group-06/issues/82)
 * [Speed and delay parameters can be passed to the car](https://github.com/DIT112-V20/group-06/issues/88)
+* [App can get current song URI](https://github.com/DIT112-V20/group-06/issues/102)
