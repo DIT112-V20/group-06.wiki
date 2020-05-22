@@ -15,3 +15,4 @@ The car moves to the music.
 * [Speed and delay parameters can be passed to the car](https://github.com/DIT112-V20/group-06/issues/88)
 * [App can get current song URI](https://github.com/DIT112-V20/group-06/issues/102)
 * [Add track name and artist](https://github.com/DIT112-V20/group-06/issues/109)
+* [Car dance speed changes based on tempo](https://github.com/DIT112-V20/group-06/issues/112)
