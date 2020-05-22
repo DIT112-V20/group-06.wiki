@@ -11,3 +11,4 @@ Finalize the project in terms of all the documentation, features specification, 
 * [Instructions on installing DJ SmartCar system](https://github.com/DIT112-V20/group-06/issues/91)
 * [Complete README.md](https://github.com/DIT112-V20/group-06/issues/113)
 * [Final product demo](https://github.com/DIT112-V20/group-06/issues/114)
+* [Finalize features specification](https://github.com/DIT112-V20/group-06/issues/108)
