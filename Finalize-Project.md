@@ -12,6 +12,9 @@ Finalize the project in terms of all the documentation, features specification, 
 1. The project documentation is in English. 
 2. The project will have a final product demo that is fun and informative.
 
+## Constraints:
+1. The product must be delivered by Sunday, May 31, 2020.
+
 ## Related user stories:
 * [Create user manual](https://github.com/DIT112-V20/group-06/issues/90)
 * [Instructions on installing DJ SmartCar system](https://github.com/DIT112-V20/group-06/issues/91)
