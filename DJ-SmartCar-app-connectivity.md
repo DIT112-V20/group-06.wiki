@@ -1,3 +1,5 @@
+The app will connect to the car using the cars IP address.
+
 ## Functional requirements:
 
 1. The app will allow users to communicate with the car using WiFi.
