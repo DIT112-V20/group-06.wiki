@@ -16,3 +16,4 @@ The purpose of DJ SmartCar is to bring joy! Not only will it help enhance group 
 * [UI Prototypes and Testing](https://github.com/DIT112-V20/group-06/wiki/UI-Prototypes-and-Testing)
 * [Ideas for further development of DJ SmartCar](https://github.com/DIT112-V20/group-06/wiki/Ideas-for-further-development-of-DJ-SmartCar)
 * [User Manual](https://github.com/DIT112-V20/group-06/wiki/User-Manual)
+* [Installation Guide](https://github.com/DIT112-V20/group-06/wiki/Installation-Guide)
