@@ -14,6 +14,7 @@ Finalize the project in terms of all the documentation, features specification, 
 
 ## Constraints:
 1. The product must be delivered by Sunday, May 31, 2020.
+2. The final product demo must be a video. 
 
 ## Related user stories:
 * [Create user manual](https://github.com/DIT112-V20/group-06/issues/90)
