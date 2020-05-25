@@ -1,7 +1,9 @@
-The car moves to the music.
+The speed of the car will change based on the average tempo of the song being played through Spotify. 
 
 ## Functional requirements:
 1. The car will move to the music.
+2. The app will play music through Spotify.
+3. The car will perform random dance moves to the music.
 
 ## Non-functional requirements:
 1. The car will move within 2 seconds of the track starting.
@@ -16,3 +18,6 @@ The car moves to the music.
 * [App can get current song URI](https://github.com/DIT112-V20/group-06/issues/102)
 * [Add track name and artist](https://github.com/DIT112-V20/group-06/issues/109)
 * [Car dance speed changes based on tempo](https://github.com/DIT112-V20/group-06/issues/112)
+
+## Other issues:
+* [Player should not show when Spotify connection times out](https://github.com/DIT112-V20/group-06/issues/97)
