@@ -3,7 +3,7 @@ The speed of the car will change based on the average tempo of the song being pl
 The car will change speed according to the following defined tempo ranges:
 
 * If the track is <60 bpm, the car's speed will be the default 30
-* If the track is 60-100 bpm, the car's speed will be 20
+* If the track is 61-100 bpm, the car's speed will be 20
 * If the track is 101-130 bpm, the car's speed will be 30
 * If the track is 131-160 bpm, the car's speed will be 40
 * If the track is >161 bpm, the car's speed will be 50 
