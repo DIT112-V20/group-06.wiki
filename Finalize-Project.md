@@ -23,3 +23,4 @@ Finalize the project in terms of all the documentation, features specification, 
 * [Final product demo](https://github.com/DIT112-V20/group-06/issues/114)
 * [Finalize features specification](https://github.com/DIT112-V20/group-06/issues/108)
 * [Write wiki page with ideas for future development](https://github.com/DIT112-V20/group-06/issues/111)
+* [Code clean up](https://github.com/DIT112-V20/group-06/issues/117)
