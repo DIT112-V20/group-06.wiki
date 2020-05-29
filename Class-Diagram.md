@@ -1,5 +1,5 @@
 ## Version 5 - Final
-![](https://i.imgur.com/x4pSp4N.png)
+![](https://i.imgur.com/NVq89wP.png)
 
 ## Version 4
 ![](https://i.imgur.com/5CUnMTx.png)
